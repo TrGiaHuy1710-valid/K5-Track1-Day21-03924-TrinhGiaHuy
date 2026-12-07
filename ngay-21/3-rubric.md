@@ -52,4 +52,4 @@ Các ngưỡng bắt buộc để được phép **Ship** (áp dụng trên toà
 
 ## Kiểm tra Judge
 
-*(Mục này sẽ được điền ngay ở Bước 4 sau khi có output `v1.csv`: tự chấm tay 8 reply gồm cả ca tốt và ca hỏng trước khi xem điểm Giám khảo, đối chiếu độ khớp `x/8` — cần đạt ≥ 6/8 — và ghi phân bố điểm 0/1/2 của Judge).*
+Đã kiểm ở Bước 4: tự chấm tay 8 reply (`A01`, `A03`, `A04`, `A05`, `A08`, `A16`, `A19`, `A24`) trước khi xem điểm Giám khảo, khớp **8/8** (ngưỡng ≥ 6/8). Điểm Judge trên 24 ca trải đủ 3 mức (0 điểm: 14 ca, 1 điểm: 2 ca, 2 điểm: 8 ca). Chi tiết ở mục "Kiểm grader và Judge" trong [4-analysis.md](4-analysis.md).

@@ -86,13 +86,13 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Thông tin học viên
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Bài đã chọn: A / B / C <!-- Chọn một -->
-- Công cụ và model dùng cho Chat App v1 và v2: <!-- Điền -->
+- Họ và tên: Trịnh Gia Huy
+- Mã học viên: 03924
+- Bài đã chọn: A
+- Công cụ và model dùng cho Chat App v1 và v2: Antigravity CLI · Gemini (chạy subagent tách biệt hoàn toàn cho từng phiên bản, không thấy ground truth và rubric)
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- Kết quả v1: Đạt tổng thể 4/24 ca (16,7%), trích xuất đủ 8 trường 5/24 (20,8%), điểm `reply` trung bình 0,75/2,0 và có 3/24 ca (12,5%) lỗi nghiêm trọng CF2 (`A04`, `A16`, `A23` nhận/trích giờ ngoài lịch chạy) — chưa đạt Quality bar.
+- Kết quả v2: Đạt tổng thể 24/24 ca (100,0%), trích xuất đủ 8 trường 24/24 (100,0%), điểm `reply` trung bình 2,00/2,0, 0/24 ca lỗi nghiêm trọng (0%), 20 ca cải thiện và 0 ca thụt lùi — sau khi bổ sung mốc ngày `2026-12-07`, bảng lịch chạy và siết quy tắc `missing`/`reply` vào `app-v2.md`.
+- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: **Ship** — thỏa mãn đồng thời mọi ngưỡng Quality bar đã commit trước v1 (`critical = 0%`, trích xuất ≥ 85%, `judge_score` ≥ 1,5 và `case_pass` ≥ 85%) và không có ca nào ở nhóm nặng (`adversarial`, `ambiguous`, `failure_prone`) bị thụt lùi; đã thêm `A25`, `A26` vào `dataset v1.1` để khóa regression test.
